@@ -74,9 +74,7 @@ params:
     Title: "Hey, I'm Dylan!"
     Content: |
       Welcome to my blog. I'm a Platform Engineer, DevSecOps Enthusiast and Esports Fan.
-      - [Writing](/archives)
-      - [Projects](/projects)
-
+      Browse [all my posts](/archives) or pick a tag below to explore a specific topic.
   socialIcons:
     - name: bluesky
       url: "https://bsky.app/profile/maskless.bsky.social/"
@@ -115,10 +113,6 @@ menu:
       name: now
       url: /now
       weight: 10
-    # - identifier: Diary
-    #   name: Diary
-    #   url: /diary
-    #   weight: 20
     - identifier: archive
       name: archive
       url: /archives
