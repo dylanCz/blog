@@ -73,7 +73,7 @@ params:
   homeInfoParams:
     Title: "Hey, I'm Dylan!"
     Content: |
-      Welcome to my blog. I'm a Platform Engineer from Scotland, and my primary interests are competitive gaming, software and security/privacy.\
+      Welcome to my blog. I'm a Platform Engineer from Scotland, and my primary interests are competitive gaming, software, security and privacy.\
       Browse [all my posts](/archives) or pick a tag below to explore a specific topic.
   socialIcons:
     - name: bluesky
